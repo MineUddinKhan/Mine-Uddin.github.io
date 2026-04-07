@@ -1,10 +1,55 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>My Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f4f4;
+        }
+        header {
+            background: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            padding: 40px;
+            text-align: center;
+        }
+        img {
+            width: 150px;
+            border-radius: 50%;
+        }
+        button {
+            padding: 10px 20px;
+            background: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #218838;
+        }
+    </style>
 </head>
-<body style="text-align:center; font-family:sans-serif;">
+<body>
+
+<header>
     <h1>Welcome to My Website 🚀</h1>
-    <p>This is my first free website!</p>
+</header>
+
+<div class="container">
+    <img src="https://i.postimg.cc/g0JbJgGs/86ef6eb8-ed62-4989-bf8f-781859c7fffa.jpg" alt="My Photo">
+    <h2>Mine Uddin</h2>
+    <p>I am a high school student passionate about coding and technology.</p>
+
+    <button onclick="alert('Hello! Thanks for visiting 😊')">
+        Click Me
+    </button>
+</div>
+
 </body>
 </html>
